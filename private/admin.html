@@ -1,0 +1,31 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>HiStranger admin</title>
+<style>:root{--ink:#2e2a47;--mute:#6f6b8c;--card:#fff;--line:rgba(130,115,190,.22);--bg:#f4f0ff}@media(prefers-color-scheme:dark){:root{--ink:#f1eeff;--mute:#a8a3c7;--card:#1e1a38;--line:rgba(200,190,255,.16);--bg:#14112a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;padding:20px;max-width:900px;margin:auto}
+h1{font-size:24px;margin:0 0 4px}.sub{color:var(--mute);font-size:14px;margin-bottom:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}.c{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.c small{color:var(--mute);display:block;font-size:13px}.c b{font-size:30px;font-weight:800}.big{grid-column:span 2}
+.g{background:linear-gradient(135deg,#8f7cf0,#f29bbb);-webkit-background-clip:text;background-clip:text;color:transparent}
+svg{width:100%;height:120px}.note{color:var(--mute);font-size:13px;margin-top:16px}</style></head><body>
+<h1>HiStranger admin</h1><div class="sub" id="upd">Loading…</div>
+<div class="grid">
+<div class="c big"><small>Online now (women · men)</small><b class="g"><span id="f">0</span> · <span id="m">0</span></b></div>
+<div class="c"><small>Searching</small><b id="s">0</b></div><div class="c"><small>In chats</small><b id="ch">0</b></div>
+<div class="c"><small>Matches (since restart)</small><b id="mt">0</b></div><div class="c"><small>Searches (since restart)</small><b id="se">0</b></div>
+<div class="c"><small>Messages relayed (count)</small><b id="ms">0</b></div><div class="c"><small>Reports</small><b id="rp">0</b></div>
+<div class="c"><small>Blocked now</small><b id="bn">0</b></div><div class="c"><small>Peak online</small><b id="pk">0</b></div>
+<div class="c"><small>Uptime</small><b id="up">0</b></div></div>
+<div class="c" style="margin-top:12px"><small>People online, last few hours (one point per minute)</small><svg id="sp" viewBox="0 0 300 100" preserveAspectRatio="none"></svg></div>
+<p class="note">Counts only. This page never shows chat messages. Numbers reset when the server restarts.</p>
+<script>
+var $=function(i){return document.getElementById(i)};
+function up(s){var m=Math.floor(s/60000);return m<60?m+" min":Math.floor(m/60)+" h "+m%60+" m"}
+function load(){fetch("/admin/stats",{cache:"no-store"}).then(function(r){return r.json()}).then(function(d){
+ $("f").textContent=d.female;$("m").textContent=d.male;$("s").textContent=d.searching;$("ch").textContent=d.chats;
+ $("mt").textContent=d.matches;$("se").textContent=d.searches;$("ms").textContent=d.messages;$("rp").textContent=d.reports;
+ $("bn").textContent=d.blockedNow;$("pk").textContent=d.peak;$("up").textContent=up(d.uptimeMs);
+ var h=d.history,mx=Math.max(1,Math.max.apply(null,h.map(function(p){return p.n})));
+ var pts=h.map(function(p,i){return (h.length>1?i*300/(h.length-1):0)+","+(95-p.n/mx*85)}).join(" ");
+ $("sp").innerHTML=h.length?'<polyline fill="none" stroke="#8f7cf0" stroke-width="2.5" points="'+pts+'"/>':"";
+ $("upd").textContent="Updated "+new Date().toLocaleTimeString()+" · refreshes every 5 seconds"}).catch(function(){$("upd").textContent="Could not load stats"})}
+load();setInterval(load,5000);
+</script></body></html>

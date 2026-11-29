@@ -19,6 +19,8 @@ const CFG = {
   REPORTS_TO_BAN: 3, BAN_MS: 60 * 60 * 1000,
 };
 
+const stats = { started: Date.now(), matches: 0, searches: 0, messages: 0, reports: 0, bans: 0, peak: 0 };
+const history = [];            // one point per minute: people online
 const waiting = new Set();     // sockets searching
 const partners = new Map();    // socket.id -> partner socket
 const reports = new Map();     // ip -> Set of reporter ips
@@ -59,7 +61,7 @@ const info = (s, t) => ({ ...s.profile, near: t === 2 ? "district" : t === 1 ? "
 function pair(a, b, t) {
   waiting.delete(a); waiting.delete(b);
   partners.set(a.id, b); partners.set(b.id, a);
-  a.last = b.id; b.last = a.id;
+  a.last = b.id; b.last = a.id; stats.matches++;
   a.emit("matched", info(b, t));
   b.emit("matched", info(a, t));
 }
@@ -96,6 +98,7 @@ io.on("connection", (socket) => {
     unpair(socket);
     socket.profile = { gender, age, state: clean(p.state), district: clean(p.district) };
     socket.since = Date.now();
+    stats.searches++;
     mark();
     waiting.add(socket);
     socket.emit("waiting");
@@ -110,7 +113,7 @@ io.on("connection", (socket) => {
     const now = Date.now();
     stamps = stamps.filter((t) => now - t < CFG.RATE_MS);
     if (stamps.length >= CFG.RATE) return socket.emit("slow-down");
-    stamps.push(now);
+    stamps.push(now); stats.messages++;
     const msg = text.trim().slice(0, CFG.MAX_LEN);
     if (msg) p.emit("message", msg);
   });
@@ -121,9 +124,9 @@ io.on("connection", (socket) => {
     if (!p) return;
     const target = ipOf(p);
     if (!reports.has(target)) reports.set(target, new Set());
-    reports.get(target).add(ip);
+    reports.get(target).add(ip); stats.reports++;
     if (reports.get(target).size >= CFG.REPORTS_TO_BAN) {
-      bans.set(target, Date.now() + CFG.BAN_MS); reports.delete(target);
+      bans.set(target, Date.now() + CFG.BAN_MS); reports.delete(target); stats.bans++;
       p.emit("banned"); p.disconnect(true);
     } else unpair(socket);
     socket.emit("reported");
@@ -131,5 +134,14 @@ io.on("connection", (socket) => {
 
   socket.on("disconnect", () => { unpair(socket); mark(); });
 });
+
+function getStats() {
+  const c = counts(), now = Date.now();
+  let blockedNow = 0; for (const t of bans.values()) if (t > now) blockedNow++;
+  return { ...stats, male: c.male, female: c.female, searching: waiting.size, chats: partners.size / 2, blockedNow, uptimeMs: now - stats.started, history };
+}
+setInterval(() => { const c = counts(), n = c.male + c.female; stats.peak = Math.max(stats.peak, n); history.push({ t: Date.now(), n }); if (history.length > 240) history.shift(); }, 60000);
+require("./seo")(app);            // /chat hub, topic and state pages, sitemap.xml, robots.txt
+require("./admin")(app, getStats); // /admin (needs ADMIN_PASSWORD)
 
 server.listen(process.env.PORT || 3000, () => console.log("Chat running on port " + (process.env.PORT || 3000)));

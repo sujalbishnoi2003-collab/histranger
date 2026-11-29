@@ -1,0 +1,362 @@
+[
+ {
+  "slug": "andhra-pradesh",
+  "name": "Andhra Pradesh",
+  "lang": "Telugu",
+  "cities": [
+   "Visakhapatnam",
+   "Vijayawada",
+   "Guntur"
+  ]
+ },
+ {
+  "slug": "arunachal-pradesh",
+  "name": "Arunachal Pradesh",
+  "lang": "Hindi",
+  "cities": [
+   "Itanagar",
+   "Naharlagun",
+   "Pasighat"
+  ]
+ },
+ {
+  "slug": "assam",
+  "name": "Assam",
+  "lang": "Assamese",
+  "cities": [
+   "Guwahati",
+   "Dibrugarh",
+   "Silchar"
+  ]
+ },
+ {
+  "slug": "bihar",
+  "name": "Bihar",
+  "lang": "Hindi",
+  "cities": [
+   "Patna",
+   "Gaya",
+   "Muzaffarpur"
+  ]
+ },
+ {
+  "slug": "chhattisgarh",
+  "name": "Chhattisgarh",
+  "lang": "Chhattisgarhi",
+  "cities": [
+   "Raipur",
+   "Bhilai",
+   "Bilaspur"
+  ]
+ },
+ {
+  "slug": "goa",
+  "name": "Goa",
+  "lang": "Konkani",
+  "cities": [
+   "Panaji",
+   "Margao",
+   "Vasco"
+  ]
+ },
+ {
+  "slug": "gujarat",
+  "name": "Gujarat",
+  "lang": "Gujarati",
+  "cities": [
+   "Ahmedabad",
+   "Surat",
+   "Vadodara"
+  ]
+ },
+ {
+  "slug": "haryana",
+  "name": "Haryana",
+  "lang": "Haryanvi",
+  "cities": [
+   "Gurugram",
+   "Faridabad",
+   "Hisar"
+  ]
+ },
+ {
+  "slug": "himachal-pradesh",
+  "name": "Himachal Pradesh",
+  "lang": "Pahari",
+  "cities": [
+   "Shimla",
+   "Dharamshala",
+   "Mandi"
+  ]
+ },
+ {
+  "slug": "jharkhand",
+  "name": "Jharkhand",
+  "lang": "Hindi",
+  "cities": [
+   "Ranchi",
+   "Jamshedpur",
+   "Dhanbad"
+  ]
+ },
+ {
+  "slug": "karnataka",
+  "name": "Karnataka",
+  "lang": "Kannada",
+  "cities": [
+   "Bengaluru",
+   "Mysuru",
+   "Hubballi"
+  ]
+ },
+ {
+  "slug": "kerala",
+  "name": "Kerala",
+  "lang": "Malayalam",
+  "cities": [
+   "Kochi",
+   "Thiruvananthapuram",
+   "Kozhikode"
+  ]
+ },
+ {
+  "slug": "madhya-pradesh",
+  "name": "Madhya Pradesh",
+  "lang": "Hindi",
+  "cities": [
+   "Bhopal",
+   "Indore",
+   "Jabalpur"
+  ]
+ },
+ {
+  "slug": "maharashtra",
+  "name": "Maharashtra",
+  "lang": "Marathi",
+  "cities": [
+   "Mumbai",
+   "Pune",
+   "Nagpur"
+  ]
+ },
+ {
+  "slug": "manipur",
+  "name": "Manipur",
+  "lang": "Meitei",
+  "cities": [
+   "Imphal",
+   "Thoubal",
+   "Churachandpur"
+  ]
+ },
+ {
+  "slug": "meghalaya",
+  "name": "Meghalaya",
+  "lang": "Khasi",
+  "cities": [
+   "Shillong",
+   "Tura",
+   "Jowai"
+  ]
+ },
+ {
+  "slug": "mizoram",
+  "name": "Mizoram",
+  "lang": "Mizo",
+  "cities": [
+   "Aizawl",
+   "Lunglei",
+   "Champhai"
+  ]
+ },
+ {
+  "slug": "nagaland",
+  "name": "Nagaland",
+  "lang": "Nagamese",
+  "cities": [
+   "Kohima",
+   "Dimapur",
+   "Mokokchung"
+  ]
+ },
+ {
+  "slug": "odisha",
+  "name": "Odisha",
+  "lang": "Odia",
+  "cities": [
+   "Bhubaneswar",
+   "Cuttack",
+   "Rourkela"
+  ]
+ },
+ {
+  "slug": "punjab",
+  "name": "Punjab",
+  "lang": "Punjabi",
+  "cities": [
+   "Ludhiana",
+   "Amritsar",
+   "Jalandhar"
+  ]
+ },
+ {
+  "slug": "rajasthan",
+  "name": "Rajasthan",
+  "lang": "Rajasthani",
+  "cities": [
+   "Jaipur",
+   "Jodhpur",
+   "Udaipur"
+  ]
+ },
+ {
+  "slug": "sikkim",
+  "name": "Sikkim",
+  "lang": "Nepali",
+  "cities": [
+   "Gangtok",
+   "Namchi",
+   "Gyalshing"
+  ]
+ },
+ {
+  "slug": "tamil-nadu",
+  "name": "Tamil Nadu",
+  "lang": "Tamil",
+  "cities": [
+   "Chennai",
+   "Coimbatore",
+   "Madurai"
+  ]
+ },
+ {
+  "slug": "telangana",
+  "name": "Telangana",
+  "lang": "Telugu",
+  "cities": [
+   "Hyderabad",
+   "Warangal",
+   "Karimnagar"
+  ]
+ },
+ {
+  "slug": "tripura",
+  "name": "Tripura",
+  "lang": "Bengali",
+  "cities": [
+   "Agartala",
+   "Udaipur",
+   "Dharmanagar"
+  ]
+ },
+ {
+  "slug": "uttar-pradesh",
+  "name": "Uttar Pradesh",
+  "lang": "Hindi",
+  "cities": [
+   "Lucknow",
+   "Kanpur",
+   "Noida"
+  ]
+ },
+ {
+  "slug": "uttarakhand",
+  "name": "Uttarakhand",
+  "lang": "Hindi",
+  "cities": [
+   "Dehradun",
+   "Haridwar",
+   "Haldwani"
+  ]
+ },
+ {
+  "slug": "west-bengal",
+  "name": "West Bengal",
+  "lang": "Bengali",
+  "cities": [
+   "Kolkata",
+   "Howrah",
+   "Siliguri"
+  ]
+ },
+ {
+  "slug": "delhi",
+  "name": "Delhi",
+  "lang": "Hindi",
+  "cities": [
+   "New Delhi",
+   "Dwarka",
+   "Rohini"
+  ]
+ },
+ {
+  "slug": "jammu-and-kashmir",
+  "name": "Jammu and Kashmir",
+  "lang": "Kashmiri",
+  "cities": [
+   "Srinagar",
+   "Jammu",
+   "Anantnag"
+  ]
+ },
+ {
+  "slug": "ladakh",
+  "name": "Ladakh",
+  "lang": "Ladakhi",
+  "cities": [
+   "Leh",
+   "Kargil",
+   "Nubra"
+  ]
+ },
+ {
+  "slug": "chandigarh",
+  "name": "Chandigarh",
+  "lang": "Punjabi",
+  "cities": [
+   "Sector 17",
+   "Mohali",
+   "Panchkula"
+  ]
+ },
+ {
+  "slug": "puducherry",
+  "name": "Puducherry",
+  "lang": "Tamil",
+  "cities": [
+   "Puducherry",
+   "Karaikal",
+   "Yanam"
+  ]
+ },
+ {
+  "slug": "andaman-and-nicobar-islands",
+  "name": "Andaman and Nicobar Islands",
+  "lang": "Hindi",
+  "cities": [
+   "Port Blair",
+   "Havelock",
+   "Diglipur"
+  ]
+ },
+ {
+  "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "lang": "Gujarati",
+  "cities": [
+   "Silvassa",
+   "Daman",
+   "Diu"
+  ]
+ },
+ {
+  "slug": "lakshadweep",
+  "name": "Lakshadweep",
+  "lang": "Malayalam",
+  "cities": [
+   "Kavaratti",
+   "Agatti",
+   "Minicoy"
+  ]
+ }
+]
