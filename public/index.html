@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="build" content="layout-fix-2">
 <title>Chat with Strangers Online Free – Random Chat India | HiStranger</title>
 <meta name="description" content="Free anonymous chat with strangers in India. Opposite gender first, people near you first. No sign-up. Hindi, Hinglish or English. 18+ only.">
 <meta property="og:title" content="HiStranger – Chat with strangers, nearby first"><meta property="og:description" content="Free, anonymous random chat. Opposite gender first and people near you first. 18+ only."><meta property="og:type" content="website">
@@ -12,16 +13,16 @@
 :root{--ink:#2e2a47;--mute:#7a7694;--card:rgba(255,255,255,.74);--line:rgba(130,115,190,.2);--pri:#9a86f3;--pri2:#f29bbb;--them:#fff;--field:rgba(255,255,255,.9);--grad:linear-gradient(135deg,#9a86f3,#f29bbb);--shadow:0 20px 50px rgba(120,100,190,.18);--bg:radial-gradient(60rem 40rem at 10% -10%,#e7ddff 0,transparent 60%),radial-gradient(50rem 40rem at 100% 0,#ffdfe9 0,transparent 55%),radial-gradient(50rem 40rem at 50% 110%,#d9f3ea 0,transparent 55%),#faf7ff}
 @media(prefers-color-scheme:dark){:root{--ink:#f1eeff;--mute:#a8a3c7;--card:rgba(36,31,64,.74);--line:rgba(200,190,255,.14);--pri:#a995ff;--pri2:#f4a3c2;--them:#2d2752;--field:rgba(20,17,40,.7);--shadow:0 20px 50px rgba(0,0,0,.4);--bg:radial-gradient(60rem 40rem at 10% -10%,#2f2260 0,transparent 60%),radial-gradient(50rem 40rem at 100% 0,#4a2142 0,transparent 55%),radial-gradient(50rem 40rem at 50% 110%,#16384a 0,transparent 55%),#14112a}}
 *{box-sizing:border-box}
-html,body{height:100%;margin:0}
-body{background:var(--bg) fixed;color:var(--ink);font:16px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+html,body{margin:0}html{height:100%}
+body{background:var(--bg) fixed;color:var(--ink);font:16px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
 header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
 .brand{font-weight:800;font-size:22px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .online{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px;font-weight:600}
 .pulse{width:9px;height:9px;border-radius:50%;background:#5cc7a8;box-shadow:0 0 0 0 rgba(92,199,168,.6);animation:pl 2s infinite}
 @keyframes pl{70%{box-shadow:0 0 0 9px rgba(92,199,168,0)}100%{box-shadow:0 0 0 0 rgba(92,199,168,0)}}
-main{flex:1;min-height:0;display:flex;justify-content:center;align-items:center;padding:8px 16px 20px}
+main{flex:1 0 auto;display:flex;justify-content:center;padding:8px 16px 20px}
 .card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
-.gate{width:100%;max-width:440px;padding:28px 24px}
+.gate{width:100%;max-width:440px;padding:28px 24px;margin:auto}
 .gate .logo{font-size:38px}
 h1{margin:6px 0 4px;font-size:30px;line-height:1.1;font-weight:800}
 .sub{color:var(--mute);margin:0 0 14px}
@@ -38,7 +39,7 @@ button.on,button.pri,.go{background:var(--grad);color:#fff;border-color:transpar
 button.go{width:100%;padding:14px;font-size:17px;box-shadow:0 10px 24px rgba(154,134,243,.4)}
 button:disabled{opacity:.5;cursor:not-allowed}
 :focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
-.chat{width:100%;max-width:760px;height:min(100%,680px);display:flex;flex-direction:column;overflow:hidden}
+.chat{width:100%;max-width:760px;height:min(76vh,680px);height:min(76dvh,680px);margin:auto;display:flex;flex-direction:column;overflow:hidden}
 .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
 .who{display:flex;gap:10px;align-items:center}.who small{display:block;color:var(--mute);font-size:13px;line-height:1.2}
 .av{width:40px;height:40px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:20px}
