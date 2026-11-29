@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chat with Strangers Online Free – Random Chat India | HiStranger</title>
+<meta name="description" content="Free anonymous chat with strangers in India. Opposite gender first, people near you first. No sign-up. Hindi, Hinglish or English. 18+ only.">
+<meta property="og:title" content="HiStranger – Chat with strangers, nearby first"><meta property="og:description" content="Free, anonymous random chat. Opposite gender first and people near you first. 18+ only."><meta property="og:type" content="website">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"HiStranger","applicationCategory":"SocialNetworkingApplication","operatingSystem":"Web","description":"Free anonymous random chat with strangers in India. Opposite gender first, nearby people first.","offers":{"@type":"Offer","price":"0","priceCurrency":"INR"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<style>
+:root{--ink:#2e2a47;--mute:#7a7694;--card:rgba(255,255,255,.74);--line:rgba(130,115,190,.2);--pri:#9a86f3;--pri2:#f29bbb;--them:#fff;--field:rgba(255,255,255,.9);--grad:linear-gradient(135deg,#9a86f3,#f29bbb);--shadow:0 20px 50px rgba(120,100,190,.18);--bg:radial-gradient(60rem 40rem at 10% -10%,#e7ddff 0,transparent 60%),radial-gradient(50rem 40rem at 100% 0,#ffdfe9 0,transparent 55%),radial-gradient(50rem 40rem at 50% 110%,#d9f3ea 0,transparent 55%),#faf7ff}
+@media(prefers-color-scheme:dark){:root{--ink:#f1eeff;--mute:#a8a3c7;--card:rgba(36,31,64,.74);--line:rgba(200,190,255,.14);--pri:#a995ff;--pri2:#f4a3c2;--them:#2d2752;--field:rgba(20,17,40,.7);--shadow:0 20px 50px rgba(0,0,0,.4);--bg:radial-gradient(60rem 40rem at 10% -10%,#2f2260 0,transparent 60%),radial-gradient(50rem 40rem at 100% 0,#4a2142 0,transparent 55%),radial-gradient(50rem 40rem at 50% 110%,#16384a 0,transparent 55%),#14112a}}
+*{box-sizing:border-box}
+html,body{margin:0}html{height:100%}
+body{background:var(--bg) fixed;color:var(--ink);font:16px/1.5 Nunito,system-ui,-apple-system,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh;min-height:100dvh;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 20px}
+.brand{font-weight:800;font-size:22px;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.online{display:flex;align-items:center;gap:8px;color:var(--mute);font-size:14px;font-weight:600}
+.pulse{width:9px;height:9px;border-radius:50%;background:#5cc7a8;box-shadow:0 0 0 0 rgba(92,199,168,.6);animation:pl 2s infinite}
+@keyframes pl{70%{box-shadow:0 0 0 9px rgba(92,199,168,0)}100%{box-shadow:0 0 0 0 rgba(92,199,168,0)}}
+main{flex:1 0 auto;display:flex;justify-content:center;padding:8px 16px 20px}
+.card{background:var(--card);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow)}
+.gate{width:100%;max-width:440px;padding:28px 24px;margin:auto}
+.gate .logo{font-size:38px}
+h1{margin:6px 0 4px;font-size:30px;line-height:1.1;font-weight:800}
+.sub{color:var(--mute);margin:0 0 14px}
+.lbl{display:block;font-weight:700;font-size:14px;margin:14px 0 6px}.lbl span{color:var(--mute);font-weight:400}
+.seg{display:flex;gap:8px}.seg button{flex:1}
+input,select{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:14px;background:var(--field);color:var(--ink);font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hint{font-size:13px;color:var(--mute);margin:10px 0 0}
+.check{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:14px 0}.check input{width:auto;margin-top:5px}
+.check a{color:var(--pri)}
+button{font:inherit;font-weight:700;cursor:pointer;border:1px solid var(--line);background:var(--field);color:var(--ink);padding:10px 16px;border-radius:14px;transition:transform .12s,box-shadow .2s}
+button:hover:not(:disabled){transform:translateY(-1px)}
+button.on,button.pri,.go{background:var(--grad);color:#fff;border-color:transparent}
+button.go{width:100%;padding:14px;font-size:17px;box-shadow:0 10px 24px rgba(154,134,243,.4)}
+button:disabled{opacity:.5;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--pri2);outline-offset:2px}
+.chat{width:100%;max-width:760px;height:min(76vh,680px);height:min(76dvh,680px);margin:auto;display:flex;flex-direction:column;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.who{display:flex;gap:10px;align-items:center}.who small{display:block;color:var(--mute);font-size:13px;line-height:1.2}
+.av{width:40px;height:40px;border-radius:50%;background:var(--grad);display:grid;place-items:center;color:#fff;font-size:20px}
+.acts{display:flex;gap:6px}.acts button{padding:8px 12px;font-size:14px}
+#log{flex:1;min-height:0;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:8px}
+.b{max-width:78%;padding:9px 14px;border-radius:18px 18px 18px 6px;background:var(--them);box-shadow:0 2px 8px rgba(120,100,190,.1);overflow-wrap:anywhere;white-space:pre-wrap;animation:in .2s}
+.b.me{align-self:flex-end;background:var(--grad);color:#fff;border-radius:18px 18px 6px 18px}
+.b.sys{align-self:center;background:none;box-shadow:none;color:var(--mute);font-size:14px;text-align:center}
+@keyframes in{from{opacity:0;transform:translateY(6px)}}
+#typing{height:22px;padding:0 18px;color:var(--mute);font-size:13px}
+form{display:flex;gap:8px;padding:12px;border-top:1px solid var(--line)}
+form input{flex:1;border-radius:999px}form button{border-radius:999px;width:46px;padding:0}
+.pop{position:fixed;inset:0;display:grid;place-items:center;background:rgba(40,30,80,.35);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:20px;z-index:10;animation:fd .2s}
+.pop[hidden]{display:none}
+@keyframes fd{from{opacity:0}}
+.sheet{width:100%;max-width:340px;background:var(--card);border:1px solid var(--line);border-radius:28px;padding:28px 24px;text-align:center;box-shadow:var(--shadow);animation:pp .35s cubic-bezier(.2,1.4,.4,1);backdrop-filter:blur(20px)}
+@keyframes pp{from{opacity:0;transform:scale(.85)}}
+.sheet h2{margin:12px 0 4px;font-size:24px}.sheet p{margin:4px 0;color:var(--mute)}.sheet p b{color:var(--ink);font-size:19px}
+.sheet button{margin-top:16px}
+.rings{position:relative;width:90px;height:90px;margin:0 auto;display:grid;place-items:center;font-size:32px}
+.rings i{position:absolute;inset:0;border-radius:50%;border:3px solid var(--pri);opacity:0;animation:rg 2.2s infinite}
+.rings i:nth-child(2){animation-delay:.7s}.rings i:nth-child(3){animation-delay:1.4s}
+@keyframes rg{0%{transform:scale(.4);opacity:.9}100%{transform:scale(1.25);opacity:0}}
+.spark{font-size:56px;animation:bn .8s}@keyframes bn{0%{transform:scale(.3) rotate(-20deg)}60%{transform:scale(1.25)}100%{transform:scale(1)}}
+.badge{display:inline-block;margin-top:8px;padding:4px 12px;border-radius:999px;background:rgba(92,199,168,.18);color:#2f9c7d;font-weight:700;font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0));transform:translate(-50%,30px);background:var(--ink);color:var(--card);padding:10px 18px;border-radius:999px;font-size:14px;opacity:0;pointer-events:none;transition:.3s;z-index:20;max-width:90%}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+.foot{text-align:center;font-size:13px;color:var(--mute);padding:0 16px 14px}.foot a{color:var(--mute)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><span class="brand">HiStranger</span><span class="online"><i class="pulse"></i><span id="online">connecting…</span></span></header>
+<main>
+  <section class="card gate" id="gate">
+    <div class="logo">💬</div>
+    <h1>Chat with strangers, free</h1>
+    <p class="sub">Anonymous random chat for India. Hindi, Hinglish or English. No sign-up, nothing saved.</p>
+    <div class="lbl">I am</div>
+    <div class="seg" id="gender"><button type="button" data-g="female">Female</button><button type="button" data-g="male">Male</button></div>
+    <label class="lbl" for="age">My age</label>
+    <select id="age"><option value="">Select age</option></select>
+    <div class="two">
+      <div><label class="lbl" for="state">State <span>(optional)</span></label><input id="state" list="states" maxlength="40" placeholder="e.g. Haryana" autocomplete="off"></div>
+      <div><label class="lbl" for="district">District <span>(optional)</span></label><input id="district" maxlength="40" placeholder="e.g. Hisar" autocomplete="off"></div>
+    </div>
+    <datalist id="states"></datalist>
+    <p class="hint">We try the opposite gender and people near you first, then open up to anyone available.</p>
+    <label class="check"><input type="checkbox" id="ok"><span>I’m 18 or older and I agree to the <a href="/terms" target="_blank">Terms</a>, <a href="/privacy" target="_blank">Privacy Policy</a> and <a href="#" id="rules">chat rules</a>.</span></label>
+    <button class="go" id="start" disabled>Start chatting</button>
+  </section>
+
+  <section class="card chat" id="chat" hidden>
+    <div class="top">
+      <div class="who"><div class="av" id="av">👤</div><div><b id="whoName">Stranger</b><small id="whoSub">Not connected</small></div></div>
+      <div class="acts"><button class="pri" id="next">Next</button><button id="stop">Stop</button><button id="report">Report</button></div>
+    </div>
+    <div id="log" aria-live="polite"></div>
+    <div id="typing"></div>
+    <form id="form"><input id="msg" maxlength="500" placeholder="Type a message…" autocomplete="off" disabled><button class="pri" id="send" disabled aria-label="Send">➤</button></form>
+  </section>
+</main>
+<footer class="foot"><a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/guidelines">Guidelines</a> · <a href="/grievance">Grievance &amp; Contact</a> · <a href="/chat">Chat hub</a> · <a href="/chat/hindi-chat-room">Hindi chat</a> · <a href="/chat/chat-near-me">Chat near me</a></footer>
+<div class="pop" id="pop" hidden><div class="sheet" id="sheet" role="dialog" aria-live="polite"></div></div>
+<div id="toast" role="status"></div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script>
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var sock = null, matched = false, active = false, tTyping, tWide, tWide2, tPop;
+  var P = { gender: "", age: 0, state: "", district: "" };
+  var esc = function (s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; };
+
+  /* ---------- setup ---------- */
+  for (var i = 18; i <= 99; i++) { var o = document.createElement("option"); o.value = o.textContent = i; $("#age").appendChild(o); }
+  "Andhra Pradesh|Arunachal Pradesh|Assam|Bihar|Chhattisgarh|Goa|Gujarat|Haryana|Himachal Pradesh|Jharkhand|Karnataka|Kerala|Madhya Pradesh|Maharashtra|Manipur|Meghalaya|Mizoram|Nagaland|Odisha|Punjab|Rajasthan|Sikkim|Tamil Nadu|Telangana|Tripura|Uttar Pradesh|Uttarakhand|West Bengal|Delhi|Jammu and Kashmir|Ladakh|Chandigarh|Puducherry".split("|").forEach(function (s) { var o = document.createElement("option"); o.value = s; $("#states").appendChild(o); });
+  try { var saved = JSON.parse(localStorage.getItem("hs_profile") || "null"); if (saved) { P = saved; setGender(P.gender); $("#age").value = P.age || ""; $("#state").value = P.state || ""; $("#district").value = P.district || ""; } } catch (e) {}
+
+  function setGender(g) { P.gender = g; Array.prototype.forEach.call(document.querySelectorAll("#gender button"), function (b) { b.classList.toggle("on", b.dataset.g === g); }); ready(); }
+  function ready() { $("#start").disabled = !($("#ok").checked && P.gender && P.age >= 18); }
+  Array.prototype.forEach.call(document.querySelectorAll("#gender button"), function (b) { b.onclick = function () { setGender(b.dataset.g); }; });
+  $("#age").onchange = function () { P.age = parseInt(this.value, 10) || 0; ready(); };
+  $("#ok").onchange = ready; ready();
+
+  /* ---------- popups ---------- */
+  function pop(html) { clearTimeout(tPop); $("#sheet").innerHTML = html; $("#pop").hidden = false; }
+  function unpop() { clearTimeout(tPop); clearTimeout(tWide); clearTimeout(tWide2); $("#pop").hidden = true; }
+  function toast(t) { var e = $("#toast"); e.textContent = t; e.classList.add("on"); setTimeout(function () { e.classList.remove("on"); }, 3200); }
+  function chime() { try { var c = new (window.AudioContext || window.webkitAudioContext)(), o = c.createOscillator(), g = c.createGain(); o.connect(g); g.connect(c.destination); o.frequency.value = 660; g.gain.setValueAtTime(.08, c.currentTime); g.gain.exponentialRampToValueAtTime(.001, c.currentTime + .45); o.start(); o.stop(c.currentTime + .45); } catch (e) {} }
+
+  $("#rules").onclick = function (e) {
+    e.preventDefault();
+    pop('<div class="spark" style="font-size:40px">📜</div><h2>Chat rules</h2><p style="text-align:left">• Be respectful. No harassment, hate or threats.<br>• No nudity, sexual pressure or illegal content.<br>• Never share phone numbers, addresses or money details.<br>• Use Report if someone breaks the rules.</p><button class="pri" id="pc">Got it</button>');
+    $("#pc").onclick = unpop;
+  };
+
+  function showSearch() {
+    var near = P.state ? "Looking for someone near " + esc(P.district || P.state) + "…" : "Looking for someone for you…";
+    pop('<div class="rings"><i></i><i></i><i></i><span>🔍</span></div><h2>Finding your match</h2><p id="ps">' + near + '</p><button id="pc">Cancel</button>');
+    $("#pc").onclick = function () { if (sock) sock.emit("leave"); setMatched(false); unpop(); $("#whoSub").textContent = "Search cancelled"; };
+    tWide = setTimeout(function () { var e = $("#ps"); if (e) e.textContent = P.state ? "Widening the search beyond your area…" : "Still looking, hang tight…"; }, 8000);
+    tWide2 = setTimeout(function () { var e = $("#ps"); if (e) e.textContent = "Opening up to everyone available…"; }, 15000);
+  }
+  function showMatch(p) {
+    var who = (p.gender === "male" ? "A man" : "A woman") + ", " + p.age;
+    var loc = [p.district, p.state].filter(Boolean).join(", ");
+    var badge = p.near === "district" ? "📍 Same district" : p.near === "state" ? "📍 Same state" : "";
+    clearTimeout(tWide); clearTimeout(tWide2);
+    pop('<div class="spark">💜</div><h2>It’s a match!</h2><p><b>' + esc(who) + '</b></p>' + (loc ? '<p>from ' + esc(loc) + '</p>' : '') + (badge ? '<span class="badge">' + badge + '</span>' : '') + '<br><button class="pri" id="pc">Start chatting</button>');
+    $("#pc").onclick = unpop;
+    tPop = setTimeout(unpop, 2800);
+    $("#whoName").textContent = who; $("#whoSub").textContent = (loc ? loc + " · " : "") + "connected";
+    $("#av").textContent = p.gender === "male" ? "🧑" : "👩";
+  }
+
+  /* ---------- chat ---------- */
+  function add(cls, text) { var d = document.createElement("div"); d.className = "b " + cls; d.textContent = text; $("#log").appendChild(d); $("#log").scrollTop = $("#log").scrollHeight; }
+  function setMatched(on) { matched = on; $("#msg").disabled = $("#send").disabled = !on; $("#report").disabled = !on; if (on) $("#msg").focus(); }
+  function search() { $("#log").innerHTML = ""; $("#typing").textContent = ""; $("#whoName").textContent = "Stranger"; $("#whoSub").textContent = "Searching…"; $("#av").textContent = "👤"; setMatched(false); showSearch(); sock.emit("find", P); }
+
+  $("#start").onclick = function () {
+    P.state = $("#state").value.trim(); P.district = $("#district").value.trim();
+    try { localStorage.setItem("hs_profile", JSON.stringify(P)); } catch (e) {}
+    $("#gate").hidden = true; $("#chat").hidden = false; active = true;
+    if (!sock) connect(); else search();
+  };
+
+  function connect() {
+    sock = io();
+    sock.on("connect", function () { if (active) search(); });
+    sock.on("stats", function (c) { $("#online").textContent = c.female + " women · " + c.male + " men online"; });
+    sock.on("matched", function (p) { $("#log").innerHTML = ""; add("sys", "You’re connected. Say hi! 👋"); setMatched(true); showMatch(p); chime(); });
+    sock.on("message", function (t) { $("#typing").textContent = ""; add("", t); });
+    sock.on("typing", function (on) { $("#typing").textContent = on ? "Typing…" : ""; });
+    sock.on("partner-left", function () { setMatched(false); $("#typing").textContent = ""; $("#whoSub").textContent = "Left the chat"; add("sys", "The stranger left."); toast("Stranger left. Press Next to meet someone new."); });
+    sock.on("slow-down", function () { toast("You’re sending messages too fast."); });
+    sock.on("reported", function () { setMatched(false); $("#whoSub").textContent = "Reported"; add("sys", "Thanks for reporting. Press Next to continue."); toast("Report sent."); });
+    sock.on("bad-profile", function () { active = false; unpop(); $("#chat").hidden = true; $("#gate").hidden = false; toast("Please choose your gender and an age of 18 or older."); });
+    sock.on("banned", function () { active = false; setMatched(false); unpop(); add("sys", "You were blocked for an hour after reports from other users."); });
+    sock.on("disconnect", function () { setMatched(false); $("#whoSub").textContent = "Reconnecting…"; });
+  }
+
+  $("#next").onclick = function () { if (sock) search(); };
+  $("#stop").onclick = function () { if (sock) sock.emit("exit"); active = false; setMatched(false); unpop(); $("#chat").hidden = true; $("#gate").hidden = false; };
+  $("#report").onclick = function () { if (matched && confirm("Report this person and end the chat?")) sock.emit("report"); };
+
+  $("#form").onsubmit = function (e) {
+    e.preventDefault();
+    var t = $("#msg").value.trim(); if (!t || !matched) return;
+    sock.emit("message", t); add("me", t); $("#msg").value = ""; sock.emit("typing", false);
+  };
+  $("#msg").oninput = function () { if (!matched) return; sock.emit("typing", true); clearTimeout(tTyping); tTyping = setTimeout(function () { sock.emit("typing", false); }, 1500); };
+})();
+</script>
+</body>
+</html>
